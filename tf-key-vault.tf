@@ -1,5 +1,5 @@
 module "key-vault" {
-  source                       = "git@github.com:hmcts/cnp-module-key-vault?ref=DTSPO-31965/remove-jenkins-ptl-access"
+  source                       = "git@github.com:hmcts/cnp-module-key-vault?ref=master"
   grant_preview_jenkins_access = var.env == "aat"
   product                      = var.product
   env                          = var.env
